@@ -1,6 +1,6 @@
 # Self-adjoint extensions of the Lorentzian Hamiltonian constraint of loop quantum gravity
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 In 1996 Thomas Thiemann constructed a symmetric Hamiltonian constraint T[N] − H^E[N] for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)), with a Lorentzian part T and a Euclidean part H^E. Thiemann proved that H^E has self-adjoint extensions, and noted in 1996 (p. 19) and again in the review of 2001 ([gr-qc/0110034](https://arxiv.org/abs/gr-qc/0110034), p. 176) that this argument does not reach the sum of the two parts. This paper shows that the full constraint has self-adjoint extensions. Whether there is only one stays open.
 
@@ -34,7 +34,7 @@ The proofs are by hand and are given in full. The parts to read with most care a
 No proof depends on a program. `programs/check_conjugation.py` (Python 3.9 or newer with numpy and scipy, about ten seconds) builds the operators at one vertex of valence three and checks the signs. It has three controls, wrong statements that it has to reject. It ends with the line `RESULT ALL CHECKS PASSED`, or with an exit code different from zero.
 
 ## Versions
-- Correction, 24 December 2026 (version 1.1 of the paper follows): correction of the description of Theorem 3. At a vertex of valence three with large spins the changed volume is never the original one, because three spins that add up to zero span a flat triangle. Version 1.0 suggested that it differs only in exceptional shapes; that holds for valence four and more. The theorems and the proofs are unchanged.
+- **1.1** (24 December 2026): correction of the description of Theorem 3. At a vertex of valence three with large spins the changed volume is never the original one, because three spins that add up to zero span a flat triangle. Version 1.0 suggested that it differs only in exceptional shapes; that holds for valence four and more. The theorems and the proofs are unchanged.
 - **1.0** (24 December 2026): first version.
 
 ## Status
