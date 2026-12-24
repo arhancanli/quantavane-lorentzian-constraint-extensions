@@ -10,7 +10,7 @@ permissions:
 jobs:
   program:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
     defaults:
       run:
         shell: bash -eo pipefail {0}
@@ -23,6 +23,8 @@ jobs:
       - run: python3 -m pip install numpy scipy
       - name: The signs of the operators at one vertex, with three controls
         run: ./run_and_check.sh python3 check_conjugation.py
+      - name: The size of the Lorentzian term at a vertex of valence three, with two controls
+        run: ./run_and_check.sh python3 check_valence_three.py
   paper:
     runs-on: ubuntu-latest
     timeout-minutes: 20
