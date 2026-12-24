@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this paper or the program, please cite them as below."
+title: "Self-adjoint extensions of the Lorentzian Hamiltonian constraint of loop quantum gravity"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-lorentzian-constraint-extensions"
+preferred-citation:
+  type: article
+  title: "Self-adjoint extensions of the Lorentzian Hamiltonian constraint of loop quantum gravity"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-lorentzian-constraint-extensions"
+  notes: "Preprint, not peer reviewed"
+references:
+  - type: article
+    title: "Quantum spin dynamics (QSD) II"
+    authors:
+      - family-names: Thiemann
+        given-names: Thomas
+    year: 1998
+    journal: "Classical and Quantum Gravity"
+    volume: 15
+    start: 875
+    end: 905
+    url: "https://arxiv.org/abs/gr-qc/9606090"
