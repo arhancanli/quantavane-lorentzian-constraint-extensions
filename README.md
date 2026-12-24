@@ -7,7 +7,7 @@ In 1996 Thomas Thiemann constructed a symmetric Hamiltonian constraint T[N] − 
 ## Results
 - **Theorem 1.** For all real lapse functions N, M and real numbers b, c the operator b T[N] + c H^E[M] commutes with one antiunitary involution. So T[N] − H^E[N] has self-adjoint extensions.
 - **Theorem 2.** The extensions can be chosen for all lapse functions at once, with commuting unitary groups: U(N)U(M) = U(N+M). In gr-qc/9606090 this is supposed before formula (3.8).
-- **Theorem 3.** For a different operator T' the extension is unique: T'[N] − H^E[N] is essentially self-adjoint for every real lapse function. In T' the volume inside T is replaced by a function of Q and the spins that equals the original volume unless the vertex is nearly degenerate, and the projections of the construction are placed outside. H^E is unchanged.
+- **Theorem 3.** For a different operator T' the extension is unique: T'[N] − H^E[N] is essentially self-adjoint for every real lapse function. In T' the volume inside T is replaced by a function of Q and the spins that equals the original volume unless the vertex is nearly degenerate (a vertex of valence three with large spins always is, so there the changed volume is never the original one), and the projections of the construction are placed outside. H^E is unchanged.
 
 Two specifications of the construction are used: every pair of edges at a vertex has one fixed arc, and triples of edges with linearly dependent tangents are left out.
 
@@ -34,6 +34,7 @@ The proofs are by hand and are given in full. The parts to read with most care a
 No proof depends on a program. `programs/check_conjugation.py` (Python 3.9 or newer with numpy and scipy, about ten seconds) builds the operators at one vertex of valence three and checks the signs. It has three controls, wrong statements that it has to reject. It ends with the line `RESULT ALL CHECKS PASSED`, or with an exit code different from zero.
 
 ## Versions
+- Correction, 24 December 2026 (version 1.1 of the paper follows): correction of the description of Theorem 3. At a vertex of valence three with large spins the changed volume is never the original one, because three spins that add up to zero span a flat triangle. Version 1.0 suggested that it differs only in exceptional shapes; that holds for valence four and more. The theorems and the proofs are unchanged.
 - **1.0** (24 December 2026): first version.
 
 ## Status
