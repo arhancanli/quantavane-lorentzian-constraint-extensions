@@ -1,10 +1,10 @@
 # Self-adjoint extensions of the Lorentzian Hamiltonian constraint of loop quantum gravity, and its size at vertices of valence three
 
-**Arhan Canli** (Quantavane). Preprint, version 3.1, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.2, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 In 1996 Thomas Thiemann constructed a symmetric Hamiltonian constraint T[N] − H^E[N] for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)), with a Lorentzian part T and a Euclidean part H^E. Thiemann proved that H^E has self-adjoint extensions, and noted in 1996 (p. 19) and again in the review of 2001 ([gr-qc/0110034](https://arxiv.org/abs/gr-qc/0110034), p. 176) that this argument does not reach the sum of the two parts. This paper shows that the full constraint has self-adjoint extensions, also on the states of each single graph if its vertices have valence at most four.
 
-**Note added in version 3.1.** There is more than one extension. [A later paper](https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness) proves: on every graph that carries gauge invariant states and has a vertex of valence three, with linearly independent tangents and a lapse that is not zero there, both deficiency indices of T[N] − H^E[N] with the original volume are infinite. For graphs with vertices of valence four and more only, the question remains open.
+**Note added in version 3.1, extended in version 3.2.** There is more than one extension. [A later paper](https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness) proves: on every graph that carries gauge invariant states and has a vertex of valence three, with linearly independent tangents and a lapse that is not zero there, both deficiency indices of T[N] − H^E[N] with the original volume are infinite. The same holds at vertices of any valence whose tangents lie on exactly three linearly independent rays; at valence four this means that two edges leave the vertex in the same direction. For vertices whose tangents span space and lie on four or more rays, opposite directions counted separately, the question remains open. At a vertex of valence three with independent tangents, gauge invariance, all relabellings of the edges and complex conjugation together leave continuum many extensions.
 
 ## Results
 - **Theorem 1.** For all real lapse functions N, M and real numbers b, c the operator b T[N] + c H^E[M] commutes with one antiunitary involution. So T[N] − H^E[N] has self-adjoint extensions.
@@ -29,10 +29,10 @@ Two specifications of the construction are used: every pair of edges at a vertex
 6. Valence three: on a triangle of fixed shape the volume and H^E are, up to smaller terms, functions of one matrix, T is antisymmetric in the three edges, and the remaining part of order s cancels. So T is bounded there. For d of order one the antisymmetry gives at most s^(9/4). In between the matrix elements are, up to a power, analytic functions of d^(−1/2) and of the square roots of two ratios, and this fixes the powers.
 
 ## Limits
-- This paper does not decide whether T − H^E with the original volume has one or many self-adjoint extensions. Theorems 3 and 4(b) are about other operators, and 4(c) is a necessary condition for a second extension, not a construction of one. At vertices of valence three there are infinitely many extensions, by the [later paper](https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness). For graphs with vertices of valence four and more only, we do not know the answer.
-- Theorem 4(a) is an upper bound. No lower bound is proved at valence three, and the constant is not computed. At valence four and more Theorem 4 says nothing; there T has size at least j^(5/2) on some states (earlier paper).
-- The extensions of Theorems 2 and C are one possible choice. They depend on the choice of mirror graphs, or of a permutation at each vertex, and are not shown to be covariant under diffeomorphisms. We make no statement about states that are averaged over diffeomorphisms.
-- Equal deficiency indices do not say whether the indices are zero. With a vertex of valence three as in the note above they are infinite, and the solutions of (T − H^E)*ψ = ±iψ are built from vectors that follow thin triangles to infinite spin. At valence four and more T can also grow faster than linearly in the spins near degenerate vertices, so the usual criterion does not apply, and we cannot say where a solution must be sought. Section 9.4 of the paper has the details.
+- This paper does not decide whether T − H^E with the original volume has one or many self-adjoint extensions. Theorems 3 and 4(b) are about other operators, and 4(c) is a necessary condition for a second extension, not a construction of one. There are infinitely many if the lapse is not zero at a vertex whose tangents lie on exactly three linearly independent rays, for example at such a vertex of valence three, by the [later paper](https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness). For vertices whose tangents span space and lie on four or more rays we do not know the answer.
+- Theorem 4(a) is an upper bound. This paper proves no lower bound at valence three, and the constant is not computed. At valence four and more Theorem 4 says nothing; there T has size at least j^(5/2) on some states (earlier paper).
+- The extensions of Theorems 2 and C are one possible choice. They depend on the choice of mirror graphs, or of a permutation at each vertex, and are not shown to be covariant under diffeomorphisms. On graphs all of whose vertices with three linearly independent tangents have valence three, the extensions can be chosen covariant under those orientation preserving diffeomorphisms that carry the chosen points and arcs along (Theorem 27 of the [later paper](https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness)). The explicit ones of Theorem C at valence three are not invariant under all relabellings of the edges (Remark 28 there). We make no statement about states that are averaged over diffeomorphisms.
+- Equal deficiency indices do not say whether the indices are zero. If the graph carries gauge invariant states and has a vertex whose tangents lie on exactly three linearly independent rays, with a lapse that is not zero there, they are infinite. At valence three the solutions of (T − H^E)*ψ = ±iψ are built from vectors that follow thin triangles to infinite spin. At vertices whose tangents span space and lie on four or more rays T can also grow faster than linearly in the spins near degenerate vertices, so the usual criterion does not apply, and we cannot say where a solution must be sought. Section 9.4 of the paper has the details.
 - The changed volume brings new free choices: two parameters and one function.
 - In loop quantum cosmology, with a multiple of the volume as lapse and the same Lorentzian term, the extension is known to be not unique ([arXiv:1906.05315](https://arxiv.org/abs/1906.05315)).
 - We do not solve the constraint. The groups commute because each operator acts at its own vertex. This does not reproduce the classical constraint algebra.
@@ -53,11 +53,18 @@ No proof depends on a program, except for one example at valence six in Lemma B,
 Each ends with the line `RESULT ALL CHECKS PASSED`, or with an exit code different from zero.
 
 ## Changes since version 3.0
+In version 3.2:
+- The sentences that called the uniqueness of the extension open for all graphs with vertices of valence four and more only are corrected. The question is open for vertices whose tangents span space and lie on four or more rays. At a vertex whose tangents lie on exactly three linearly independent rays, with a lapse that is not zero there, the extension is not unique, by version 2.0 of the later paper.
+- What the later paper says about symmetries and covariance is added, with references.
+- All theorems, proofs and programs are unchanged, and so are the numbers of theorems, sections and equations.
+
+In version 3.1:
 - The sentences that called the uniqueness of the extension open at valence three are corrected, with a reference to the later paper.
 - The reference arXiv:2003.13622 (Thiemann 2020) is new.
 - All theorems, proofs and programs are unchanged, and so are the numbers of theorems, sections and equations.
 
 ## Versions
+- **3.2** (25 December 2026): the statements on uniqueness at valence four and more are made exact, after version 2.0 of the later paper, see above.
 - **3.1** (25 December 2026): note on the later paper about uniqueness, see above.
 - **3.0** (25 December 2026): extensions on the states of one graph: Section 9 with Theorems A and C and Lemma B, a summary for the whole constraint, two programs and references. All older theorems, proofs and numbers are unchanged; the new statements have letters.
 - **2.0** (25 December 2026): vertices of valence three with the original volume (Theorem 4, Section 6). The numbers of the lemmas and of the later theorems and sections moved in this version (Lemma 4 of version 1.1 is Lemma 5 since then, and so on).
