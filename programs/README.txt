@@ -1,5 +1,5 @@
 Programs for "Self-adjoint extensions of the Lorentzian Hamiltonian constraint of loop quantum gravity, and its size at vertices
-of valence three" (Arhan Canli, Quantavane), version 3.2; the programs are those of version 3.0. No proof depends on them, except
+of valence three" (Arhan Canli, Quantavane), version 3.3; the programs are those of version 3.0. No proof depends on them, except
 for one example at valence six in Lemma B(c), which is not used elsewhere.
 
 Python 3.9 or newer. python3 -m pip install numpy scipy. Run them inside this folder.
