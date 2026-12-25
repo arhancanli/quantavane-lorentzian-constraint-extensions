@@ -1,8 +1,8 @@
 # Self-adjoint extensions of the Lorentzian Hamiltonian constraint of loop quantum gravity, and its size at vertices of valence three
 
-**Arhan Canli** (Quantavane). Preprint, version 2.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
-In 1996 Thomas Thiemann constructed a symmetric Hamiltonian constraint T[N] − H^E[N] for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)), with a Lorentzian part T and a Euclidean part H^E. Thiemann proved that H^E has self-adjoint extensions, and noted in 1996 (p. 19) and again in the review of 2001 ([gr-qc/0110034](https://arxiv.org/abs/gr-qc/0110034), p. 176) that this argument does not reach the sum of the two parts. This paper shows that the full constraint has self-adjoint extensions. Whether there is only one stays open. Version 2.0 adds a bound on the size of T at vertices of valence three, with the volume of 1996, and two consequences.
+In 1996 Thomas Thiemann constructed a symmetric Hamiltonian constraint T[N] − H^E[N] for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)), with a Lorentzian part T and a Euclidean part H^E. Thiemann proved that H^E has self-adjoint extensions, and noted in 1996 (p. 19) and again in the review of 2001 ([gr-qc/0110034](https://arxiv.org/abs/gr-qc/0110034), p. 176) that this argument does not reach the sum of the two parts. This paper shows that the full constraint has self-adjoint extensions. Whether there is only one stays open. Version 3.0 adds that the extensions exist on the states of each single graph if its vertices have valence at most four.
 
 ## Results
 - **Theorem 1.** For all real lapse functions N, M and real numbers b, c the operator b T[N] + c H^E[M] commutes with one antiunitary involution. So T[N] − H^E[N] has self-adjoint extensions.
@@ -12,6 +12,9 @@ In 1996 Thomas Thiemann constructed a symmetric Hamiltonian constraint T[N] − 
   - (a) On states with these spins the operator of the vertex in T has norm at most C (j1 j2 j3)^(3/4) (1+d)^(−9/4). So T is bounded on triangles of any fixed shape with d > 0, and it can be large only on thin triangles.
   - (b) If all vertices have valence at most three, the operator with (1+s)^(−k) on both sides of T − H^E at each vertex is essentially self-adjoint for k ≥ 5/8. This is another operator: its lapse depends on the state.
   - (c) If all vertices have valence at most three, (T[N] − H^E[N])*ψ = ±iψ and ψ is not zero, then ψ has parts on thin triangles, d ≤ A s^(5/9), at arbitrarily large spins, for every A > 0.
+- **Theorem A** (new in 3.0). Let a permutation of the edges at a vertex reverse all orientations of triples of edges. If the edges are exchanged in this way, each one carried along the arc to its new place, one gets a unitary operator S on the states of one graph with S T S⁻¹ = −T and S H^E S⁻¹ = −H^E at this vertex.
+- **Lemma B** (new). At every vertex of valence three or four an exchange of two edges does this. At valence five there is such a permutation if no three tangents are dependent. At valence six there are vertices without one.
+- **Theorem C** (new). So for a graph whose vertices have valence at most four, the deficiency indices of T[N] − H^E[N] are equal on the states of this one graph, and extensions with commuting groups exist there. No mirror graphs are needed.
 
 Two specifications of the construction are used: every pair of edges at a vertex has one fixed arc, and triples of edges with linearly dependent tangents are left out.
 
@@ -19,37 +22,42 @@ Two specifications of the construction are used: every pair of edges at a vertex
 1. Reverse the orientation of the edges at a vertex. The volume does not change. H^E contains the orientation once and changes its sign. The extrinsic curvature K, a commutator of the volume and H^E, changes its sign. T contains the orientation once and K twice, so it changes its sign too.
 2. Complex conjugation also changes the sign of both parts. The product of the two operations commutes with both.
 3. No reflection of space is needed. The operators act at each vertex separately, so it is enough to reflect the edges in a small ball around each vertex and to pair each graph with its mirror graphs.
-4. The volume is a square root, and the slope of a square root is infinite at zero. This spoils the count of powers of the spins at nearly degenerate vertices. If the root is made smooth there, the count of 1996 is true, and T' grows at most like the square root of the spins.
-5. Valence three: on a triangle of fixed shape the volume and H^E are, up to smaller terms, functions of one matrix, T is antisymmetric in the three edges, and the remaining part of order s cancels. So T is bounded there. For d of order one the antisymmetry gives at most s^(9/4). In between the matrix elements are, up to a power, analytic functions of d^(−1/2) and of the square roots of two ratios, and this fixes the powers.
+4. Up to valence four the mirror graph is not needed. A suitable exchange of two edges also reverses the orientation. To act on the states of the same graph, the exchanged edge has to run along the arc back to the old end point.
+5. The volume is a square root, and the slope of a square root is infinite at zero. This spoils the count of powers of the spins at nearly degenerate vertices. If the root is made smooth there, the count of 1996 is true, and T' grows at most like the square root of the spins.
+6. Valence three: on a triangle of fixed shape the volume and H^E are, up to smaller terms, functions of one matrix, T is antisymmetric in the three edges, and the remaining part of order s cancels. So T is bounded there. For d of order one the antisymmetry gives at most s^(9/4). In between the matrix elements are, up to a power, analytic functions of d^(−1/2) and of the square roots of two ratios, and this fixes the powers.
 
 ## Limits
 - We do not know whether T − H^E with the original volume has one or many self-adjoint extensions, also not for graphs whose vertices have valence at most three. Theorems 3 and 4(b) are about other operators, and 4(c) is a necessary condition for a second extension, not a construction of one.
 - Theorem 4(a) is an upper bound. No lower bound is proved at valence three, and the constant is not computed. At valence four and more Theorem 4 says nothing; there T has size at least j^(5/2) on some states (earlier paper).
-- The extensions of Theorem 2 are one possible choice. They depend on the choice of mirror graphs and are not shown to be covariant under diffeomorphisms.
+- The extensions of Theorems 2 and C are one possible choice. They depend on the choice of mirror graphs, or of a permutation at each vertex, and are not shown to be covariant under diffeomorphisms. We make no statement about states that are averaged over diffeomorphisms.
+- Equal deficiency indices do not say whether the indices are zero. Two obstacles are left for uniqueness: T can grow faster than linearly in the spins near degenerate vertices, so the usual criterion does not apply; and we have no estimate that forces a solution of (T − H^E)*ψ = ±iψ to leave the thin triangles at valence three. At valence four and more we cannot even say where such a solution must be sought. Section 9.4 of the paper has the details.
 - The changed volume brings new free choices: two parameters and one function.
 - In loop quantum cosmology, with a multiple of the volume as lapse and the same Lorentzian term, the extension is known to be not unique ([arXiv:1906.05315](https://arxiv.org/abs/1906.05315)).
 - We do not solve the constraint. The groups commute because each operator acts at its own vertex. This does not reproduce the classical constraint algebra.
 
 ## Earlier work
-The operators, von Neumann's theorem as the tool, the conjugation for H^E and the open question are due to Thiemann. Alesci, Liegener and Zipfel ([arXiv:1306.0861](https://arxiv.org/abs/1306.0861)) computed the matrix elements of the Lorentzian part at vertices of valence three in terms of the matrix elements of the volume. The matrix of Q at valence three was found by De Pietri ([gr-qc/9701041](https://arxiv.org/abs/gr-qc/9701041)), according to Brunnemann and Thiemann ([gr-qc/0405060](https://arxiv.org/abs/gr-qc/0405060)), who gave a formula of this kind for all valences. Zhang, Lewandowski and Ma ([arXiv:1805.08644](https://arxiv.org/abs/1805.08644)) proved essential self-adjointness for an operator with both parts, without volume, at vertices of valence two. The Euclidean part and the constraint with a curvature operator are treated in [our earlier paper](https://github.com/arhancanli/quantavane-euclidean-constraint-self-adjoint). We have not found an earlier proof for the sum T − H^E, nor an earlier bound for T; the search and its gaps are described in Section 1.5 of the paper.
+The operators, von Neumann's theorem as the tool, the conjugation for H^E and the open question are due to Thiemann. Alesci, Liegener and Zipfel ([arXiv:1306.0861](https://arxiv.org/abs/1306.0861)) computed the matrix elements of the Lorentzian part at vertices of valence three in terms of the matrix elements of the volume. The matrix of Q at valence three was found by De Pietri ([gr-qc/9701041](https://arxiv.org/abs/gr-qc/9701041)), according to Brunnemann and Thiemann ([gr-qc/0405060](https://arxiv.org/abs/gr-qc/0405060)), who gave a formula of this kind for all valences. Brunnemann and Rideout ([arXiv:0706.0469](https://arxiv.org/abs/0706.0469), [arXiv:1003.2348](https://arxiv.org/abs/1003.2348)) described the orientations at a vertex by oriented matroids and classified them up to permutations of the edges. Zhang, Lewandowski and Ma ([arXiv:1805.08644](https://arxiv.org/abs/1805.08644)) proved essential self-adjointness for an operator with both parts, without volume, at vertices of valence two. The Euclidean part and the constraint with a curvature operator are treated in [our earlier paper](https://github.com/arhancanli/quantavane-euclidean-constraint-self-adjoint). We have not found an earlier proof for the sum T − H^E, nor an earlier bound for T; the search and its gaps are described in Section 1.5 of the paper.
 
 ## What a reader should check
-The proofs are by hand and are given in full. The parts to read with most care are Lemma 6 (the sign changes, with fixed arcs), Lemma 7 (mirror graphs with analytic edges), the arrangement in cubes after it, the tensor product in the proof of Theorem 2, the orders in Section 5.3, and in Section 6 the proof that T is bounded on triangles that are not thin (steps (iii) to (v)) and Steps 2 and 4 of the proof of the bound.
+The proofs are by hand and are given in full. The parts to read with most care are, in version 3.0, the proof of Theorem A (the arcs in the exchange, and that the space of one graph is preserved) and Lemma B(b); in the older parts Lemma 6 (the sign changes, with fixed arcs), Lemma 7 (mirror graphs with analytic edges), the arrangement in cubes after it, the tensor product in the proof of Theorem 2, the orders in Section 5.3, and in Section 6 the proof that T is bounded on triangles that are not thin (steps (iii) to (v)) and Steps 2 and 4 of the proof of the bound.
 
 ## Programs
-No proof depends on a program. Python 3.9 or newer with numpy and scipy.
+No proof depends on a program, except for one example at valence six in Lemma B, which is not used elsewhere. Python 3.9 or newer with numpy and scipy.
 - `programs/check_conjugation.py` builds the operators at one vertex of valence three with the smallest spins and checks the signs, with three controls that it has to reject.
 - `programs/check_valence_three.py` computes the size of T at one vertex of valence three for given spins, up to 40960, and compares its growth with the powers in Theorem 4(a), with two controls (one to two minutes). At small spins the exponent for d = 0 is still far from 9/4; the program extrapolates it.
+- `programs/check_exchange.py` applies H and T, with all projections, to random functions at one vertex of valence three and one of valence four and tests S T S⁻¹ = −T, with controls that have to fail (about ten seconds).
+- `programs/check_vertex_patterns.py` tries all orientation patterns at valence four and five in integer arithmetic, and compares the number of classes with the table of Brunnemann and Rideout (a few seconds, no packages needed).
 
 Each ends with the line `RESULT ALL CHECKS PASSED`, or with an exit code different from zero.
 
-## Changes since version 1.1
-- Added: Theorem 4, Section 6 (vertices of valence three) with complete proofs, the second program, and references to earlier work at valence three.
-- Title and abstract were adjusted.
-- Theorems 1, 2 and 3 and their proofs are unchanged. The numbers of the lemmas and of the later theorems and sections moved (Lemma 4 of version 1.1 is now Lemma 5, and so on).
+## Changes since version 2.0
+- Added: Section 9 with Theorems A and C and Lemma B, a summary of what is proved and what is open for the whole constraint, two programs, and references.
+- The abstract, the introduction and three remarks mention the new section.
+- All older theorems and proofs are unchanged, and so are the numbers of theorems, sections and equations. The new statements have letters.
 
 ## Versions
-- **2.0** (25 December 2026): vertices of valence three, see above.
+- **3.0** (25 December 2026): extensions on the states of one graph, see above.
+- **2.0** (25 December 2026): vertices of valence three with the original volume (Theorem 4, Section 6). The numbers of the lemmas and of the later theorems and sections moved in this version (Lemma 4 of version 1.1 is Lemma 5 since then, and so on).
 - **1.1** (24 December 2026): correction of the description of Theorem 3. At a vertex of valence three with large spins the changed volume is never the original one, because three spins that add up to zero span a flat triangle. Version 1.0 suggested that it differs only in exceptional shapes; that holds for valence four and more. The theorems and the proofs are unchanged.
 - **1.0** (24 December 2026): first version.
 
