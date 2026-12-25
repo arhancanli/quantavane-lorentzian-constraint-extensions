@@ -25,6 +25,10 @@ jobs:
         run: ./run_and_check.sh python3 check_conjugation.py
       - name: The size of the Lorentzian term at a vertex of valence three, with two controls
         run: ./run_and_check.sh python3 check_valence_three.py
+      - name: The exchange of edges on the operators, valence three and four, with controls
+        run: ./run_and_check.sh python3 check_exchange.py
+      - name: The orientation patterns at valence four, five and six, exact
+        run: ./run_and_check.sh python3 check_vertex_patterns.py
   paper:
     runs-on: ubuntu-latest
     timeout-minutes: 20
