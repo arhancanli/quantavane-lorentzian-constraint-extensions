@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-25
-version: "3.1"
+version: "3.2"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-lorentzian-constraint-extensions"
 preferred-citation:
@@ -40,4 +40,4 @@ references:
         affiliation: Quantavane
     year: 2026
     url: "https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness"
-    notes: "Preprint, version 1.0, not peer reviewed"
+    notes: "Preprint, version 2.1, not peer reviewed"
